@@ -8,5 +8,5 @@ The website consists of HTML elements such as the following:
 - Paragraph
 - Unordered List
 - Ordered List
-- Images
-- Links
+- Image
+- Link
